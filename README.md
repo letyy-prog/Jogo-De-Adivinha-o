@@ -1,4 +1,4 @@
-# Jogo de Adivinhação Simples em Pythomn
+# Jogo de Adivinhação Simples em Python
 
 Projeto simples desenvolvido para praticar lógica de programação.
 
